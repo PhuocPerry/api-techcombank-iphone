@@ -21,7 +21,7 @@ Giải pháp tự động bắt và đồng bộ biến động số dư **Techc
 - [Giấy phép](#giấy-phép)
 
 ---
-
+https://ibb.co/Tq7ZnTng
 ## Giới thiệu & Bài toán
 
 Khi xây dựng bot bán hàng, hệ thống tự động kích hoạt dịch vụ hoặc công cụ quản lý thu chi cá nhân, nhu cầu phổ biến nhất là **nhận biết ngay lập tức khi tài khoản ngân hàng có biến động số dư**.
