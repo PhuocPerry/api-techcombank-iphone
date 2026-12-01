@@ -11,12 +11,11 @@ Nhược điểm thiết bị Iphone của bạn cần:
 - không bao giờ tắt nguồn 
 - Ios của thiết bị cần từ iOS 27 trở lên
 ---
-
----
 <img src="https://i.ibb.co/prMgsPsL/image.png" alt="Demo" width="320" />
+---
 ## Giới thiệu & Bài toán
 
-Khi xây dựng bot bán hàng, hệ thống tự động kích hoạt dịch vụ hoặc công cụ quản lý thu chi cá nhân, nhu cầu phổ biến nhất là **nhận biết ngay lập tức khi tài khoản ngân hàng có biến động số dư**.
+Khi xây dựng bot bán hàng, hệ thống tự động kích hoạt dịch vụ hoặc công cụ quản lý thu chi cá nhân, nhu cầu phổ biến nhất là **nhận biết ngay lập tức khi tài khoản ngân hàng có biến động số dư theo giá rẻ**.
 
 Các cách làm truyền thống thường gặp hạn chế:
 - **Dùng cổng thanh toán / bên trung gian:** Mất phí duy trì hoặc phí theo giao dịch, phụ thuộc hạ tầng bên thứ ba.
@@ -41,17 +40,13 @@ Các cách làm truyền thống thường gặp hạn chế:
 [Chuyển khoản Techcombank]
            │
            ▼
-[Push Notification trên iPhone]
-           │
-           ▼
-[Apple Shortcuts - Automation]
+[apps Shortcuts của apple tự ]
   ├── Đọc nội dung thông báo thô
-  ├── Kiểm tra từ khóa biến động (+ / -)
+  ├── Kiểm tra từ khóa tiêu đề chính biến động (+ VNĐ)
+  ├── Kiểm tra từ khóa tiêu đề phụ  (chuyen tien hoặc nội dung bạn setup)
   ├── Tách số tiền & nội dung chuyển khoản
-  └── Gửi HTTP POST (JSON + API Key)
+  └── Gửi HTTP giao tức POST vì get k gửi được context của ngân hàng 
            │
            ▼
 [Webhook / API Server của bạn]
-  ├── Xác thực token / secret
-  ├── Chống trùng lặp giao dịch
-  └── Cập nhật đơn hàng / thông báo bot
+  ├── Xác thực nhận dữ liệu... Tự làm nhé không có demo đâu
