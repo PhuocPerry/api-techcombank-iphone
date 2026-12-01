@@ -6,22 +6,14 @@
 
 Giải pháp tự động bắt và đồng bộ biến động số dư **Techcombank** trực tiếp trên **iPhone** thông qua **Apple Shortcuts (Phím tắt)** — không cần server trung gian tốn tài nguyên, không cần treo tool giả lập 24/7, đẩy dữ liệu real-time về webhook/API của bạn chỉ trong vài giây.
 
+Nhược điểm thiết bị Iphone của bạn cần:
+- 24/7 có mạng dữ liệu di động
+- không bao giờ tắt nguồn 
+- Ios của thiết bị cần từ iOS 27 trở lên
 ---
 
-## Mục lục
-
-- [Giới thiệu & Bài toán](#giới-thiệu--bài-toán)
-- [Điểm nổi bật](#điểm-nổi-bật)
-- [Kiến trúc hoạt động](#kiến-trúc-hoạt-động)
-- [Yêu cầu chuẩn bị](#yêu-cầu-chuẩn-bị)
-- [Hướng dẫn thiết lập trên iPhone](#hướng-dẫn-thiết-lập-trên-iphone)
-- [Định dạng dữ liệu Webhook (Payload)](#định-dạng-dữ-liệu-webhook-payload)
-- [Ví dụ nhận dữ liệu phía Backend](#ví-dụ-nhận-dữ-liệu-phía-backend)
-- [Lưu ý bảo mật & Vận hành ổn định](#lưu-ý-bảo-mật--vận-hành-ổn-định)
-- [Giấy phép](#giấy-phép)
-
 ---
-https://ibb.co/Tq7ZnTng
+![Demo]([https://i.ibb.co/xxxxxxx/ten-anh.png](https://ibb.co/Tq7ZnTng))
 ## Giới thiệu & Bài toán
 
 Khi xây dựng bot bán hàng, hệ thống tự động kích hoạt dịch vụ hoặc công cụ quản lý thu chi cá nhân, nhu cầu phổ biến nhất là **nhận biết ngay lập tức khi tài khoản ngân hàng có biến động số dư**.
