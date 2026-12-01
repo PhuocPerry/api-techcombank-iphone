@@ -13,7 +13,7 @@ Nhược điểm thiết bị Iphone của bạn cần:
 ---
 
 ---
-![Demo]([https://i.ibb.co/AbCdEfG/screenshot.png)](https://ibb.co/Tq7ZnTng)
+<img src="https://i.ibb.co/prMgsPsL/image.png" alt="Demo" width="320" />
 ## Giới thiệu & Bài toán
 
 Khi xây dựng bot bán hàng, hệ thống tự động kích hoạt dịch vụ hoặc công cụ quản lý thu chi cá nhân, nhu cầu phổ biến nhất là **nhận biết ngay lập tức khi tài khoản ngân hàng có biến động số dư**.
